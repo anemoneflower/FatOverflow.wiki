@@ -7,3 +7,5 @@ GroupPurhcaseList: "/gplist"
 Participate: "/participate"
 
 GroupParticipate: "/gp"
+
+Making group purchase: "/mgp"
