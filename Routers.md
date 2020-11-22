@@ -11,3 +11,5 @@ GroupParticipate: "/gp"
 Making group purchase: "/mgp"
 
 Products: "/products"
+
+CreateReview: "/createReview
